@@ -69,7 +69,7 @@ const MainPage = () => {
                 </div>
                 <h1 className="text-4xl font-bold text-[#78350F] mb-2">Gran Rifa Solidaria</h1>
                 <p className="text-[#92400E] text-lg flex items-center justify-center gap-2">
-                    Ayúdanos con los gastos médicos de nuestro gatito <Heart className="fill-red-400 text-red-400 w-5 h-5" />
+                    ♥En memoria de nuestro precioso guerrero ♥ <Heart className="fill-red-400 text-red-400 w-5 h-5" />
                 </p>
             </header>
 
